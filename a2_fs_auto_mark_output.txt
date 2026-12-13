@@ -1,0 +1,21 @@
+--------------------------------------------------------------------------------
+START: Assignment 2 Final Submission
+--------------------------------------------------------------------------------
+Public testcases passed. Awarded 10/20 before private marking cases.
+Public input modes: 1-1=stdin, 1-2=stdin, 1-3=stdin, 1-4=stdin
+
+Private marking cases:
+--------------------------------------------------------------------------------
+1-5: PASS (stdin); Valgrind clean
+1-6: PASS (stdin); Valgrind clean
+1-7: PASS (stdin); Valgrind clean
+1-8: PASS (stdin); Valgrind clean
+1-9: PASS (stdin); Valgrind clean
+1-10: PASS (stdin); Valgrind clean
+1-11: PASS (stdin); Valgrind clean
+1-12: PASS (stdin); Valgrind clean
+1-13: PASS (stdin); Valgrind clean
+1-14: PASS (stdin); Valgrind clean
+--------------------------------------------------------------------------------
+END: Final grade: 20/20 = 100%
+--------------------------------------------------------------------------------
